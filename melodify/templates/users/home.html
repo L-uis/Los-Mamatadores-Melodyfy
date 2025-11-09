@@ -1,0 +1,12 @@
+<!-- templates/accounts/login.html -->
+{% extends 'base.html' %}
+{% block title %}Iniciar Sesión{% endblock %}
+
+{% block content %}
+<h2>Home usuario</h2>
+<form method="post">
+    {% csrf_token %}
+    <a href="/users/logout/">cerrar sesion</a>
+
+</form>
+{% endblock %}
